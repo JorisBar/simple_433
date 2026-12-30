@@ -1,0 +1,16 @@
+# KiCad temporary files
+*.kicad_prl
+*.bak
+*.bck
+*.tmp
+*-backups/
+_autosave-*
+~*.lck
+fp-info-cache
+.history/
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+
+/Private/
