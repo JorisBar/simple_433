@@ -3,7 +3,7 @@ title: "Simple 433"
 github: "https://github.com/JorisBar/simple_433"
 description: "433 MHz transmitter and receiver PCBs with impedance matched wire antennas using a VNA. The PCBs are intended to be manufactured at home using the toner transfer PCB etching method. An emphasis is put on the RF performance of these PCBs."
 created_at: "2026-12-29"
-total_time: "17h 18m"
+total_time: "19h 18m"
 ---
 
 # December 30, 2026: VNA measurements
@@ -103,5 +103,15 @@ I can't attach all of the images to this journal entry because SVG is not suppor
 
 ![](https://fabricate.hackclub-assets.com/f6ada0495a9c759eb9ec2d038fcc55f7f21a7c910bd4d06b16bb540c6988ed84/image-png/simple_433_receiver_3D_render.png)
 ![](https://fabricate.hackclub-assets.com/25c8973bd32ee0f072100a20bcc159a03237583be482488ac46d165183e4e802/image-png/simple_433_transmitter_3D_render.png)
+
+**Total time spent: 2h**
+
+# December 31, 2026 (entry 4): Wrote the README
+<!-- fabricate:entry 8659 -->
+
+The last part of this profect is writing the README.md file. I had all of the other files prepared, so i just needed to write the whole text and import all of the images and BOM. This was quite time consuming. I made sure to read all of the hackclub's instructions on writting READMEs and submitting. I think I did a good job. I explained the whole project and my reason for making it. Everything came out looking quite well.
+
+![](https://fabricate.hackclub-assets.com/65b6670d354cb485b6db372d198981e33f2067da8ab90a20977ad7ef62118b1a/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/b7ba5a9840861823a4ea5eea041aae0485cc765d41ddc3ecb41d9622e8f9d814/image-png/image.png)
 
 **Total time spent: 2h**
