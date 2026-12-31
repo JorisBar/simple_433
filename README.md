@@ -54,6 +54,7 @@ This project includes only the RF PCBs, so separate MCU development boards or ot
 ## Receiver PCB
 
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/jorisbar/simple_433/tree/main/PCBs/Receiver)
+
 <a href="PCBs\Receiver\Images\simple_433_receiver.svg">
   <img src="PCBs\Receiver\Images\simple_433_receiver.svg" width="700" alt="Receiver schematic">
 </a>
