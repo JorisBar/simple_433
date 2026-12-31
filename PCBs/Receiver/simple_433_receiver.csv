@@ -1,0 +1,14 @@
+Reference,Qty,Value,Footprint,LCSC Part,
+C1,1,2.4pF,Capacitor_SMD:C_0603_1608Metric,C27741,https://www.lcsc.com/product-detail/C27741.html
+C2,1,6pF,Capacitor_SMD:C_0603_1608Metric,C37474,https://www.lcsc.com/product-detail/C37474.html
+C3,1,0.1uF,Capacitor_SMD:C_0603_1608Metric,C52711259,https://www.lcsc.com/product-detail/C52711259.html
+"C4,C5",2,1uF,Capacitor_SMD:C_0603_1608Metric,C5199872,https://www.lcsc.com/product-detail/C5199872.html
+D1,1,RED,LED_SMD:LED_0603_1608Metric,C965799,https://www.lcsc.com/product-detail/C965799.html
+D2,1,BLUE,LED_SMD:LED_0603_1608Metric,C51933294,https://www.lcsc.com/product-detail/C51933294.html
+L1,1,33nH,Inductor_SMD:L_0603_1608Metric,C98073,https://www.lcsc.com/product-detail/C98073.html
+L2,1,27nH,Inductor_SMD:L_0603_1608Metric,C98072,https://www.lcsc.com/product-detail/C98072.html
+R2,1,10k,Resistor_SMD:R_0603_1608Metric,C49652949,https://www.lcsc.com/product-detail/C49652949.html
+"R3,R4",2,1k,Resistor_SMD:R_0603_1608Metric,C2907002,https://www.lcsc.com/product-detail/C2907002.html
+U1,1,WF480RA H VL2.8MA S8T&R,easyeda2kicad:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL,C7434470,https://www.lcsc.com/product-detail/C7434470.html
+U2,1,MG6208T3-33,easyeda2kicad:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR,C22395365,https://www.lcsc.com/product-detail/C22395365.html
+X1,1,XTM32013521QT00351001,easyeda2kicad:OSC-SMD_4P-L3.2-W2.5-BL_SIT1602AI,C41383240,https://www.lcsc.com/product-detail/C41383240.html
