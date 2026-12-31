@@ -18,11 +18,13 @@ This project includes two PCBs that will be manufactured at home using the toner
 
 ## Project overview
 
+This project includes only the RF PCBs, so separate MCU development boards or other signal sources and receivers are needed. There is also an LED on the receiver PCB, so an MCU is not necessary for very simple signals.
+
 <a href="Media\project_diagram.svg">
   <img src="Media\project_diagram.svg" width="700" alt="Project diagram">
 </a>
 
-This project includes only the RF PCBs, so separate MCU development boards or other signal sources and receivers are needed. There is also an LED on the receiver PCB, so an MCU is not necessary for very simple signals.
+
 
 ## Design considerations
 
